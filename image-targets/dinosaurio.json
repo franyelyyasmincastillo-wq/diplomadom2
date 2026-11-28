@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/dinosaurio_luminance.png",
+  "resources": {
+    "originalImage": "dinosaurio_original.png",
+    "croppedImage": "dinosaurio_cropped.png",
+    "thumbnailImage": "dinosaurio_thumbnail.png",
+    "luminanceImage": "dinosaurio_luminance.png"
+  },
+  "name": "dinosaurio",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 64,
+    "width": 442,
+    "height": 589,
+    "isRotated": true,
+    "originalWidth": 569,
+    "originalHeight": 589
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795886123614,
+  "updated": 1795886123614
+}
